@@ -11,7 +11,7 @@ Inkscape's DXF R12 and R14 exporter can be found here on [Inkscape's gitlab repo
 
 Probably better than BetterBetterDXF but probably also outdated is [BigBlueSaw](https://www.bigbluesaw.com/saw/big-blue-saw-blog/general-updates/big-blue-saws-dxf-export-for-inkscape.html). The download is right before the comments section.
 
-Another old DXF exporter for OpenSCAD is https://github.com/brad/Inkscape-OpenSCAD-DXF-Export.
+Another old but better coded DXF exporter for OpenSCAD is https://github.com/brad/Inkscape-OpenSCAD-DXF-Export. (Seams to contain code from Bob and bigbluesaw) 
 
 Very early version of an dxf exporter can be found here https://inkscape.org/~Moini/★dxf-outlines-test.
 
