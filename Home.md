@@ -19,3 +19,5 @@ Finally maybe [Inkcut](https://inkscape.org/de/~frmdstryr/★inkcut) also might 
 
 Simon also describes an alternative approach:
 "_One more thing, for those reading this far. Most of the time when I, personally, want to get a DXF from a file loaded in Inkscape, I save it as an EPS, and convert to DXF using the pstoedit package. This preserves splines and curves, which is nice, but requires the use of a command-line tool, which isn't for everyone._"
+
+You can contact us at _bbdfxpubliuc ut fablab-hamburg.org_ or the Inkscape developers via mailing lists (lists.inkscape.org/postorius/lists/?all-lists), forum (inkscape.org/forums/extensions/), or the chatroom (chat.inkscape.org/channel/team_devel)
