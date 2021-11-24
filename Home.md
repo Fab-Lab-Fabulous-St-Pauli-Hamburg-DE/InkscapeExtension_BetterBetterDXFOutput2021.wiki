@@ -15,7 +15,7 @@ Another old but better coded DXF exporter for OpenSCAD is https://github.com/bra
 
 Very early version of an dxf exporter can be found here https://inkscape.org/~Moini/★dxf-outlines-test.
 
-Finally maybe [Inkcut](https://inkscape.org/de/~frmdstryr/★inkcut) also might be helpful.
+Finally maybe [Inkcut](https://inkscape.org/de/~frmdstryr/★inkcut) or this old [gcode generator](https://www.cnc-club.ru/forum/viewtopic.php?f=33&t=35#p65) also might be helpful or an inspiration.
 
 Simon also describes an alternative approach:
 "_One more thing, for those reading this far. Most of the time when I, personally, want to get a DXF from a file loaded in Inkscape, I save it as an EPS, and convert to DXF using the pstoedit package. This preserves splines and curves, which is nice, but requires the use of a command-line tool, which isn't for everyone._"
